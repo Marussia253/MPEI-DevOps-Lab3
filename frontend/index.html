@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Рейтинг артистов</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <h1>Рейтинг артистов</h1>
+        <p>Анализ выручки от бронирований</p>
+    </header>
+
+    <main class="container">
+
+        <section class="filters">
+            <h2>Выберите период бронирования</h2>
+
+            <form id="filters-form">
+                <label for="date-from">
+                    Начальная дата
+                </label>
+                <input type="date" id="date-from" required>
+
+                <label for="date-to">
+                    Конечная дата
+                </label>
+                <input type="date" id="date-to" required>
+
+                <button type="submit">
+                    Построить рейтинг
+                </button>
+            </form>
+        </section>
+
+        <section class="results">
+            <h2>Результаты анализа</h2>
+
+            <div class="summary">
+                <div class="summary-card">
+                    <h3>Общая выручка</h3>
+                    <p id="total-revenue">—</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Количество артистов</h3>
+                    <p id="artists-count">—</p>
+                </div>
+            </div>
+
+            <p id="status" role="status">
+                Выберите период и нажмите
+                «Построить рейтинг».
+            </p>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Место</th>
+                            <th>Артист</th>
+                            <th>Выручка, ₽</th>
+                            <th>Доля, %</th>
+                        </tr>
+                    </thead>
+                    <tbody id="ranking-body">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

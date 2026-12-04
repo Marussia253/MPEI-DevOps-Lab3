@@ -1,0 +1,176 @@
+
+/* Общие настройки */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f5fa;
+    color: #20283a;
+    line-height: 1.5;
+}
+
+/* Заголовок сайта */
+.header {
+    background: #243b67;
+    color: white;
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 34px;
+}
+
+.header p {
+    margin: 12px 0 0;
+    color: #d7e3f7;
+}
+
+/* Основное содержимое */
+.container {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.filters,
+.results {
+    background: white;
+    border-radius: 12px;
+    padding: 28px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 22px;
+}
+
+/* Выбор периода */
+#filters-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="date"] {
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    background: #3468d5;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 12px 20px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2452b1;
+}
+
+/* Карточки с результатами */
+.summary {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin: 22px 0;
+}
+
+.summary-card {
+    background: #edf3ff;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.summary-card h3 {
+    font-size: 15px;
+    color: #58677c;
+    margin: 0 0 10px;
+}
+
+.summary-card p {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+    color: #243b67;
+}
+
+/* Сообщения о состоянии */
+#status {
+    color: #64748b;
+    margin: 20px 0;
+}
+
+/* Таблица рейтинга */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #243b67;
+    color: white;
+    text-align: left;
+    padding: 15px;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tbody tr:hover {
+    background: #f1f5ff;
+}
+
+tbody tr:nth-child(even) {
+    background: #f8faff;
+}
+
+/* Адаптация для телефона */
+@media (max-width: 650px) {
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .filters,
+    .results {
+        padding: 18px;
+    }
+
+    #filters-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .summary {
+        grid-template-columns: 1fr;
+    }
+
+    th,
+    td {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
